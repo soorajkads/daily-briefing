@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/06/15/spacexs-biggest-ever-ipo-just-grew-to-85-7-billion-raised/",
+    "title": "SpaceX's biggest-ever IPO just grew to $85.7 billion raised",
+    "date": "2026-06-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/15/1138953/man-als-first-power-user-brain-implant-speech/",
+    "title": "This man with ALS is \"the first power user\" of a brain implant that lets him speak",
+    "date": "2026-06-15",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/15/ai-agents-are-becoming-employees-newcore-emerges-with-66m-to-give-them-identities/",
+    "title": "As AI agents become employees, NewCore emerges with $66M to give them identities",
+    "date": "2026-06-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/15/uk-unveils-sweeping-social-media-ban-for-users-under-16/",
+    "title": "UK unveils sweeping social media ban for users under 16",
+    "date": "2026-06-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260614011850.htm",
+    "title": "New GLP-1 diabetes pill delivers major weight loss and blood sugar control",
+    "date": "2026-06-15",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [],
+    "why_matters": ""
+  }
+]
