@@ -15,7 +15,7 @@ import logging
 import re
 from datetime import datetime, timedelta, timezone
 
-import feedparser
+import atoma
 import requests
 
 from config import (
@@ -81,13 +81,30 @@ def _cutoff_time() -> datetime:
     return datetime.now(timezone.utc) - timedelta(hours=GATHER_WINDOW_HOURS)
 
 
-def _parse_feed_time(entry) -> datetime | None:
-    """Extract published or updated time from a feedparser entry."""
-    for attr in ("published_parsed", "updated_parsed"):
-        t = getattr(entry, attr, None)
-        if t:
-            return datetime(*t[:6], tzinfo=timezone.utc)
-    return None
+def _parse_feed(content: bytes) -> list:
+    """Parse RSS or Atom bytes; return a list of normalized (title, link, pub_date, snippet) tuples."""
+    entries = []
+    try:
+        feed = atoma.parse_rss_bytes(content)
+        for item in feed.items:
+            pub = item.pub_date  # already a timezone-aware datetime or None
+            snippet = item.description or ""
+            entries.append((item.title or "", item.link or "", pub, snippet))
+        return entries
+    except Exception:
+        pass
+    try:
+        feed = atoma.parse_atom_bytes(content)
+        for entry in feed.entries:
+            pub = entry.updated or entry.published
+            link = entry.links[0].href if entry.links else ""
+            title = entry.title.value if entry.title else ""
+            snippet = entry.summary.value if entry.summary else ""
+            entries.append((title, link, pub, snippet))
+        return entries
+    except Exception:
+        pass
+    return entries
 
 
 def _strip_html(text: str) -> str:
@@ -101,35 +118,40 @@ def _strip_html(text: str) -> str:
 # Google News RSS
 # ---------------------------------------------------------------------------
 
-def _fetch_one_feed(label: str, url: str, cutoff: datetime) -> list[dict]:
-    """Fetch a single RSS feed and return normalized items within the window."""
+def _fetch_one_feed(label: str, feed_url: str, cutoff: datetime, origin: str = "google_news") -> list[dict]:
+    """Fetch a single RSS/Atom feed and return normalized items within the window."""
     try:
-        feed = feedparser.parse(url)
+        resp = requests.get(
+            feed_url,
+            timeout=FETCH_TIMEOUT_SECONDS,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; DailyBriefing/1.0)"},
+        )
+        resp.raise_for_status()
+        raw_entries = _parse_feed(resp.content)
     except Exception as exc:
-        logger.warning("Could not parse feed '%s': %s", label, exc)
+        logger.warning("Could not fetch/parse feed '%s': %s", label, exc)
         return []
 
     items = []
-    for entry in feed.entries:
-        pub = _parse_feed_time(entry)
-        # Drop items outside the 48-hour window; keep items with no date
-        # (rare but real) so we don't silently lose fresh stories.
-        if pub is not None and pub < cutoff:
-            continue
-
-        url = entry.get("link", "")
+    for (title, link, pub, snippet) in raw_entries:
+        # Ensure pub is timezone-aware before comparing
+        if pub is not None:
+            if pub.tzinfo is None:
+                pub = pub.replace(tzinfo=timezone.utc)
+            if pub < cutoff:
+                continue
 
         items.append({
-            "title":        _strip_html(entry.get("title", "")).strip(),
-            "url":          url,
+            "title":        _strip_html(title).strip(),
+            "url":          link,
             "source_label": label,
             "published":    pub.isoformat() if pub else "",
-            "snippet":      _strip_html(entry.get("summary", "")).strip(),
-            "origin":       "google_news",
+            "snippet":      _strip_html(snippet).strip(),
+            "origin":       origin,
             "theme":        _FEED_THEMES.get(label, "Technology"),
         })
 
-    logger.info("Google News [%-15s]: %d items in window", label, len(items))
+    logger.info("Feed [%-20s]: %d items in window", label, len(items))
     return items
 
 
@@ -137,7 +159,7 @@ def fetch_google_news(cutoff: datetime) -> list[dict]:
     """Fetch all configured topic and keyword Google News RSS feeds."""
     items = []
     for label, url in GOOGLE_NEWS_TOPIC_FEEDS + GOOGLE_NEWS_KEYWORD_FEEDS:
-        items.extend(_fetch_one_feed(label, url, cutoff))
+        items.extend(_fetch_one_feed(label, url, cutoff, origin="google_news"))
     return items
 
 
@@ -207,33 +229,10 @@ def fetch_direct_feeds(cutoff: datetime) -> list[dict]:
     """
     items = []
     for label, feed_url in DIRECT_RSS_FEEDS:
-        try:
-            feed = feedparser.parse(feed_url)
-        except Exception as exc:
-            logger.warning("Could not parse direct feed '%s': %s", label, exc)
-            continue
-
-        count = 0
-        for entry in feed.entries:
-            pub = _parse_feed_time(entry)
-            if pub is not None and pub < cutoff:
-                continue
-            url = entry.get("link", "")
-            if not url:
-                continue
-            items.append({
-                "title":        _strip_html(entry.get("title", "")).strip(),
-                "url":          url,
-                "source_label": label,
-                "published":    pub.isoformat() if pub else "",
-                "snippet":      _strip_html(entry.get("summary", "")).strip(),
-                "origin":       "direct_feed",
-                "theme":        _FEED_THEMES.get(label, "Technology"),
-            })
-            count += 1
-
-        logger.info("Direct RSS  [%-15s]: %d items in window", label, count)
-
+        feed_items = _fetch_one_feed(label, feed_url, cutoff, origin="direct_feed")
+        # Drop entries with no URL
+        feed_items = [x for x in feed_items if x.get("url")]
+        items.extend(feed_items)
     return items
 
 
