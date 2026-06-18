@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "url": "https://x.com/NoamShazeer/status/2067400851438932297",
+    "title": "Noam Shazeer Joins OpenAI",
+    "date": "2026-06-18",
+    "run": 1,
+    "source_label": "Noam Shazeer / X (Twitter)",
+    "themes": [
+      "AI",
+      "talent"
+    ],
+    "why_matters": "A researcher of this standing moving from Google to OpenAI is a significant indicator of where the field's leading minds are choosing to work."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/18/ai-data-centers-just-got-a-government-mandated-fast-lane-to-the-grid/",
+    "title": "AI data centers just got a government-mandated fast lane to the grid",
+    "date": "2026-06-18",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Policy",
+      "AI",
+      "energy"
+    ],
+    "why_matters": "Federal regulators are formally removing a key bottleneck for AI infrastructure buildout, accelerating the timeline for new large-scale compute capacity in the US."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260617032211.htm",
+    "title": "Superconductivity breakthrough could unlock ultra-efficient electronics",
+    "date": "2026-06-18",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science",
+      "superconductivity",
+      "energy"
+    ],
+    "why_matters": "If this nanoscale redesign holds up in real applications, it could lead to electronics and compute hardware that consume a fraction of today's energy — directly relevant as data center power demand soars."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/18/1138755/search-for-dark-matter-blown-wide-open/",
+    "title": "The search for dark matter has been blown wide open",
+    "date": "2026-06-18",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "Science",
+      "physics",
+      "dark matter"
+    ],
+    "why_matters": "The dominant dark matter detection strategy has hit a fundamental wall, forcing a complete rethink — a rare moment when an entire field of physics must pivot to new instrumentation."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/18/amazon-hopes-to-challenge-nvidia-more-directly-by-selling-its-ai-chips/",
+    "title": "Amazon hopes to challenge Nvidia more directly by selling its AI chips",
+    "date": "2026-06-18",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology",
+      "AI chips",
+      "Nvidia",
+      "Amazon"
+    ],
+    "why_matters": "A $50 billion chip competitor entering the market would be the most credible challenge to Nvidia's AI hardware dominance to date, with potential to reduce GPU costs across the industry."
+  }
+]
