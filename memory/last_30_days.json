@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "url": "https://www.nature.com/articles/d41586-026-01947-1",
+    "title": "Is AI ruining our skills? Early results are in – and they're not good",
+    "date": "2026-06-19",
+    "run": 1,
+    "source_label": "Nature",
+    "themes": [
+      "AI",
+      "macro_trends",
+      "healthcare"
+    ],
+    "why_matters": "If you're building AI-assisted products, designing for maintained human competence — not just AI output — may be the next critical product requirement."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/18/openai-is-bringing-on-some-big-guns-in-the-lead-up-to-its-ipo/",
+    "title": "OpenAI is bringing on some big guns in the lead-up to its IPO",
+    "date": "2026-06-19",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "business",
+      "market_moves",
+      "policy"
+    ],
+    "why_matters": "Shazeer's move signals where foundational AI researchers see leverage; the Strategic Futures team shows OpenAI is simultaneously preparing for IPO scrutiny and shaping the governance standards it expects to become law."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/19/1139270/brain-computer-interface-trials-are-taking-off/",
+    "title": "Brain-computer interface trials are taking off",
+    "date": "2026-06-19",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "Science",
+      "technology",
+      "healthcare",
+      "capability_shifts"
+    ],
+    "why_matters": "With the first regulatory approval in hand, BCIs have a clinical pathway — the commercial opportunity for assistive communication and motor restoration is now open, not theoretical."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260617032209.htm",
+    "title": "Scientists May Have Found What Really Triggers Alzheimer's Disease",
+    "date": "2026-06-19",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science",
+      "science_frontiers",
+      "healthcare",
+      "alzheimers"
+    ],
+    "why_matters": "If the trigger is protein competition for microtubule binding — not simply plaque buildup — it could explain why thousands of plaque-clearing clinical trials failed, and opens an entirely new class of drug targets."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/19/the-us-says-asmls-top-chip-tool-may-be-in-china-asml-says-it-isnt/",
+    "title": "The US says ASML's top chip tool may be in China. ASML says it isn't.",
+    "date": "2026-06-19",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Policy",
+      "technology",
+      "geopolitics",
+      "semiconductors",
+      "AI"
+    ],
+    "why_matters": "A single point of failure sits at the heart of the global AI chip supply chain — if ASML's controls were ever breached, it would represent one of the most consequential technology transfer events in decades."
+  }
+]
