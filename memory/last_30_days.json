@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "url": "https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million/",
+    "title": "Hyundai buys Boston Dynamics",
+    "date": "2026-06-20",
+    "run": 1,
+    "source_label": "Startup Fortune",
+    "themes": [
+      "Business",
+      "Technology"
+    ],
+    "why_matters": "Humanoid robotics is moving from demo to deployment — Hyundai owns both the robot and the factory it will work in, removing the first-customer problem."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/20/nobel-laureate-john-jumper-is-leaving-deepmind-for-rival-anthropic/",
+    "title": "Nobel laureate John Jumper is leaving DeepMind for rival Anthropic",
+    "date": "2026-06-20",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "Business"
+    ],
+    "why_matters": "Two top AI scientists leaving DeepMind in one week signals intensifying competition for frontier AI talent — and hints at friction inside Google's AI labs."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/19/1139313/a-startup-claims-it-broke-through-a-bottleneck-thats-holding-back-llms/",
+    "title": "A startup claims it broke through a bottleneck that's holding back LLMs",
+    "date": "2026-06-20",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "AI",
+      "Technology"
+    ],
+    "why_matters": "If the efficiency gains hold at scale, SubQ could dramatically lower the cost of running AI — removing a key barrier to deploying intelligence in more places and products."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/19/1139270/brain-computer-interface-trials-are-taking-off/",
+    "title": "Brain-computer interface trials are taking off",
+    "date": "2026-06-20",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "Science",
+      "AI"
+    ],
+    "why_matters": "BCIs have crossed from laboratory research into clinical deployment — the question is no longer whether they work, but how fast they can scale and what new functions AI-powered decoding will unlock."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260618041501.htm",
+    "title": "SpaceX wants to build AI data centers in space. Will it work?",
+    "date": "2026-06-20",
+    "run": 1,
+    "source_label": "The Conversation / Science Daily",
+    "themes": [
+      "Technology",
+      "AI"
+    ],
+    "why_matters": "The AI compute race is now large enough to put orbital infrastructure on the serious agenda — understanding the real engineering gaps separates genuine opportunity from hype."
+  }
+]
