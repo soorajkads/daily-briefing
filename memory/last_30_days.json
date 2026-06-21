@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/06/20/nobel-laureate-john-jumper-is-leaving-deepmind-for-rival-anthropic/",
+    "title": "Nobel laureate John Jumper is leaving DeepMind for rival Anthropic",
+    "date": "2026-06-21",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "talent",
+      "Anthropic",
+      "DeepMind",
+      "AlphaFold",
+      "biology"
+    ],
+    "why_matters": "The researcher who used AI to crack protein folding is now at Anthropic — the biggest single talent signal of where frontier science is heading."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/21/when-the-trump-administration-cracks-down-on-anthropic-who-benefits/",
+    "title": "When the Trump administration cracks down on Anthropic, who benefits?",
+    "date": "2026-06-21",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "policy",
+      "regulation",
+      "export controls",
+      "Anthropic",
+      "national security"
+    ],
+    "why_matters": "Governments can now pull commercial AI models offline by invoking national security — a regulatory lever every AI product builder must factor into their roadmap."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260621060305.htm",
+    "title": "Chinese sodium battery surprised scientists by matching key Tesla benchmarks",
+    "date": "2026-06-21",
+    "run": 1,
+    "source_label": "ScienceDaily",
+    "themes": [
+      "Science",
+      "batteries",
+      "energy",
+      "China",
+      "EVs",
+      "supply chain"
+    ],
+    "why_matters": "A sodium battery matching Tesla-quality manufacturing could break lithium's grip on EV supply chains — sodium is abundant, cheap, and free from the geopolitical chokepoints that haunt lithium."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/21/techcrunch-mobility-a-new-robotaxi-scorecard-shows-chinas-dominance/",
+    "title": "TechCrunch Mobility: A new robotaxi scorecard shows China's dominance",
+    "date": "2026-06-21",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology",
+      "autonomous vehicles",
+      "robotaxi",
+      "China",
+      "Waymo",
+      "mobility"
+    ],
+    "why_matters": "The first real-time, quantitative global benchmark for the autonomous vehicle race puts China in the lead — a result that upends assumptions about where the self-driving industry stands."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/21/beyond-siri-here-are-the-practical-ai-features-coming-to-your-iphone-in-ios-27/",
+    "title": "Beyond Siri: Here are the practical AI features coming to your iPhone in iOS 27",
+    "date": "2026-06-21",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "Apple",
+      "consumer AI",
+      "mobile",
+      "on-device AI",
+      "iOS"
+    ],
+    "why_matters": "Apple is shipping ambient AI into the daily workflows of over a billion users without requiring a new interface — setting the benchmark for what practical, embedded AI actually looks like."
+  }
+]
