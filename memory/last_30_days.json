@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/",
+    "title": "OpenAI unveils its first custom chip, built by Broadcom",
+    "date": "2026-06-24",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": "OpenAI controlling its own silicon is the first concrete step toward breaking Nvidia's grip on the economics of AI inference."
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/06/executive-order-bumps-up-deadline-to-move-off-quantum-vulnerable-crypto/",
+    "title": "White House drastically shortens deadline for dropping quantum-vulnerable crypto",
+    "date": "2026-06-24",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": "Any product or organization handling sensitive data now has a firm, earlier deadline — and attackers are already collecting encrypted data today to decrypt once quantum computers arrive."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/24/agility-robotics-plans-to-go-public-via-spac-in-a-2-5b-deal/",
+    "title": "Agility Robotics plans to go public via SPAC in a $2.5B deal",
+    "date": "2026-06-24",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": "The first major humanoid robotics company going public signals the industry is crossing from R&D prototypes into commercial deployment at scale."
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/06/oracles-21000-layoffs-help-drive-its-debt-fueled-ai-investments/",
+    "title": "Oracle's 21,000 layoffs help drive its debt-fueled AI investments",
+    "date": "2026-06-24",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": "Oracle is converting headcount into compute at massive scale, making visible the macro pattern of enterprise AI adoption: fewer people, far more infrastructure."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260623083108.htm",
+    "title": "New superconducting X-ray detector is up to 1,000 times more sensitive",
+    "date": "2026-06-24",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [],
+    "why_matters": "A 1,000x jump in X-ray sensitivity makes previously inaccessible experiments possible — from quantum material discovery to molecular biology — unlocking new problem spaces for researchers."
+  }
+]
