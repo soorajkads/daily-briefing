@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/gadgets/2026/06/ibm-claims-worlds-first-sub-1-nanometer-chip-technology/",
+    "title": "IBM claims world's first sub-1 nanometer chip technology",
+    "date": "2026-06-25",
+    "run": 1,
+    "source_label": "",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/",
+    "title": "OpenAI unveils its first custom chip, built by Broadcom",
+    "date": "2026-06-25",
+    "run": 1,
+    "source_label": "",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/25/amazon-ups-india-bet-with-fresh-13b-ai-infrastructure-investment/",
+    "title": "Amazon ups India bet with fresh $13B AI infrastructure investment",
+    "date": "2026-06-25",
+    "run": 1,
+    "source_label": "",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/",
+    "title": "General Intuition's $2.3B bet that video games can train AI agents for the real world",
+    "date": "2026-06-25",
+    "run": 1,
+    "source_label": "",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/25/databricks-former-ai-chief-thinks-he-can-cut-ais-power-bill-by-1000x/",
+    "title": "Databricks' former AI chief thinks he can cut AI's power bill by 1,000x",
+    "date": "2026-06-25",
+    "run": 1,
+    "source_label": "",
+    "themes": [],
+    "why_matters": ""
+  }
+]
