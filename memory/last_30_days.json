@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/06/26/openai-limits-gpt-5-6-rollout-after-government-request-says-restrictions-shouldnt-be-the-norm/",
+    "title": "OpenAI limits GPT-5.6 rollout after government request",
+    "date": "2026-06-26",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://scrollprize.org/firstscroll",
+    "title": "An entire Herculaneum scroll has been read for the first time",
+    "date": "2026-06-26",
+    "run": 1,
+    "source_label": "Vesuvius Challenge / Scroll Prize",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/25/1139696/ibm-unveils-sub1nm-chip/",
+    "title": "IBM has unveiled chip technology that could help extend Moore’s Law another decade",
+    "date": "2026-06-26",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/",
+    "title": "General Intuition’s $2.3B bet that video games can train AI agents for the real world",
+    "date": "2026-06-26",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/06/antibiotic-megacluster-discovery-provides-new-strategy-to-fight-superbugs/",
+    "title": "Antibiotic “megacluster” discovery provides new strategy to fight superbugs",
+    "date": "2026-06-26",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/26/openai-limits-gpt-5-6-rollout-after-government-request-says-restrictions-shouldnt-be-the-norm/",
+    "title": "OpenAI limits GPT-5.6 rollout after government request",
+    "date": "2026-06-26",
+    "run": 2,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": "The US government is acting as a gatekeeper for the most capable AI models, creating what critics call a de facto involuntary licensing regime that will shape who builds what—and when."
+  },
+  {
+    "url": "https://scrollprize.org/firstscroll",
+    "title": "An entire Herculaneum scroll has been read for the first time",
+    "date": "2026-06-26",
+    "run": 2,
+    "source_label": "Vesuvius Challenge / Scroll Prize",
+    "themes": [],
+    "why_matters": "X-ray scanning plus ML can now read sealed, carbonized documents—a capability shift that unlocks millennia of preserved-but-inaccessible human knowledge without physical destruction."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/06/25/1139696/ibm-unveils-sub1nm-chip/",
+    "title": "IBM has unveiled chip technology that could help extend Moore’s Law another decade",
+    "date": "2026-06-26",
+    "run": 2,
+    "source_label": "MIT Technology Review",
+    "themes": [],
+    "why_matters": "If vertical stacking moves into production, the cost and energy economics of AI compute improve substantially for at least another decade—directly affecting what’s feasible to build and run."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/",
+    "title": "General Intuition’s $2.3B bet that video games can train AI agents for the real world",
+    "date": "2026-06-26",
+    "run": 2,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": "If cheap, abundant, pre-labeled gameplay footage can substitute for expensive real-world robotics data, it lowers the training-cost floor for physical AI agents by orders of magnitude."
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/06/antibiotic-megacluster-discovery-provides-new-strategy-to-fight-superbugs/",
+    "title": "Antibiotic “megacluster” discovery provides new strategy to fight superbugs",
+    "date": "2026-06-26",
+    "run": 2,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": "A four-molecule coordinated attack on a single microbial pathway is a fundamentally new strategy that could revive the stalled antibiotic pipeline against drug-resistant bacteria."
+  }
+]
