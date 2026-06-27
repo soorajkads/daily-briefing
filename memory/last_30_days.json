@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "url": "https://www.semafor.com/article/06/27/2026/us-releases-powerful-anthropic-model-mythos-to-some-us-companies",
+    "title": "U.S. allows Anthropic to release Mythos AI to 'trusted' US organizations",
+    "date": "2026-06-27",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [],
+    "why_matters": "For the first time, the US government is acting as the gatekeeper deciding which organizations can access frontier AI models — reshaping competitive dynamics for any company building on AI."
+  },
+  {
+    "url": "https://arstechnica.com/health/2026/06/antibiotic-megacluster-discovery-provides-new-strategy-to-fight-superbugs/",
+    "title": "Antibiotic \"megacluster\" discovery provides new strategy to fight superbugs",
+    "date": "2026-06-27",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": "The four-molecule concert strategy directly targets the core reason antibiotics fail — single-point resistance — suggesting a new design principle for drugs."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260621111234.htm",
+    "title": "Scientists stunned by signs of ancient life in a place no one expected",
+    "date": "2026-06-27",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [],
+    "why_matters": "Expands the known envelope of where life can sustain itself — relevant to the search for life on other worlds and to our map of Earth's early biology."
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/06/spacex-plans-to-launch-starlink-mobile-service-in-the-us/",
+    "title": "SpaceX plans to launch Starlink mobile service in the US",
+    "date": "2026-06-27",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": "If SpaceX launches its own mobile contracts, it enters a US market worth hundreds of billions annually — disrupting the existing telecom structure with satellite-native infrastructure."
+  },
+  {
+    "url": "https://arstechnica.com/cars/2026/06/vw-may-close-four-factories-to-adapt-to-the-future-report-says/",
+    "title": "VW may close four factories to adapt to the future, report says",
+    "date": "2026-06-27",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": "VW's restructuring is a visible data point on how the EV transition, combined with tariffs and China competition, is forcing legacy industrial giants to shrink their core footprint."
+  }
+]
