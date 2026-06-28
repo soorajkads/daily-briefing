@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/06/26/trump-admin-releases-anthropic-mythos-to-be-used-by-more-than-100-us-companies-agencies/",
+    "title": "Trump Admin releases Anthropic Mythos to be used by more than 100 US companies, agencies",
+    "date": "2026-06-28",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "Policy"
+    ],
+    "why_matters": "The US government is now exercising direct control over which organizations can access frontier AI models — a new form of power over the AI supply chain that has no real precedent."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/27/asian-ai-startups-launch-mythos-like-models-as-anthropics-export-ban-drags-on/",
+    "title": "Asian AI startups launch Mythos-like models as Anthropic's export ban drags on",
+    "date": "2026-06-28",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "Business"
+    ],
+    "why_matters": "Export controls on frontier AI are directly accelerating the development of alternatives abroad, fragmenting what was until recently a US-dominated market."
+  },
+  {
+    "url": "https://chipsandcheese.com/p/top500-at-isc26-we-have-a-new-number",
+    "title": "TOP500 at ISC'26: We have a New Number 1 Supercomputer",
+    "date": "2026-06-28",
+    "run": 1,
+    "source_label": "Chips and Cheese",
+    "themes": [
+      "Technology",
+      "Science"
+    ],
+    "why_matters": "China has reached exascale compute without US chips, using its own indigenous CPU and memory technology — closing a gap that US export controls were meant to maintain."
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/06/south-korea-plans-to-train-entire-military-as-drone-warriors/",
+    "title": "South Korea plans to train entire military as \"drone warriors\"",
+    "date": "2026-06-28",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Technology",
+      "Policy"
+    ],
+    "why_matters": "A whole-military doctrine of mass drone competency, not just specialist units, signals a structural shift in military hardware demand and will drive investment in mass-market drone and counter-drone technologies."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260622091518.htm",
+    "title": "New vitamin B12 therapy shows promise against deadly brain cancer",
+    "date": "2026-06-28",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A molecule that selectively navigates the blood-brain barrier and targets glioblastoma while boosting current therapies would address one of medicine's most stubborn unsolved problems."
+  }
+]

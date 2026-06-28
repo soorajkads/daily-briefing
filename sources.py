@@ -15,7 +15,9 @@ import logging
 import re
 from datetime import datetime, timedelta, timezone
 
-import feedparser
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
 import requests
 
 from config import (
@@ -81,13 +83,70 @@ def _cutoff_time() -> datetime:
     return datetime.now(timezone.utc) - timedelta(hours=GATHER_WINDOW_HOURS)
 
 
-def _parse_feed_time(entry) -> datetime | None:
-    """Extract published or updated time from a feedparser entry."""
-    for attr in ("published_parsed", "updated_parsed"):
-        t = getattr(entry, attr, None)
-        if t:
-            return datetime(*t[:6], tzinfo=timezone.utc)
-    return None
+def _parse_rss_time(text: str) -> datetime | None:
+    """Parse an RFC-2822 or ISO-8601 date string into a UTC datetime."""
+    if not text:
+        return None
+    text = text.strip()
+    try:
+        return parsedate_to_datetime(text).astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        return datetime.fromisoformat(text.replace("Z", "+00:00")).astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
+# Namespace map for Atom feeds
+_ATOM_NS = "http://www.w3.org/2005/Atom"
+
+
+def _parse_feed_xml(text: str) -> list[dict]:
+    """
+    Parse RSS 2.0 or Atom XML into a list of entry dicts with keys:
+    title, link, summary, published (datetime | None).
+    """
+    try:
+        root = ET.fromstring(text)
+    except ET.ParseError:
+        return []
+
+    entries = []
+
+    # RSS 2.0
+    for item in root.iter("item"):
+        def _text(tag):
+            el = item.find(tag)
+            return (el.text or "") if el is not None else ""
+        pub = _parse_rss_time(_text("pubDate"))
+        entries.append({
+            "title": _text("title"),
+            "link": _text("link"),
+            "summary": _text("description"),
+            "published": pub,
+        })
+
+    # Atom
+    ns = _ATOM_NS
+    for entry in root.iter(f"{{{ns}}}entry"):
+        def _atext(tag):
+            el = entry.find(f"{{{ns}}}{tag}")
+            return (el.text or "") if el is not None else ""
+        link_el = entry.find(f"{{{ns}}}link")
+        link = link_el.get("href", "") if link_el is not None else ""
+        pub_raw = _atext("published") or _atext("updated")
+        pub = _parse_rss_time(pub_raw)
+        summary_el = entry.find(f"{{{ns}}}summary") or entry.find(f"{{{ns}}}content")
+        summary = (summary_el.text or "") if summary_el is not None else ""
+        entries.append({
+            "title": _atext("title"),
+            "link": link,
+            "summary": summary,
+            "published": pub,
+        })
+
+    return entries
 
 
 def _strip_html(text: str) -> str:
@@ -101,27 +160,26 @@ def _strip_html(text: str) -> str:
 # Google News RSS
 # ---------------------------------------------------------------------------
 
-def _fetch_one_feed(label: str, url: str, cutoff: datetime) -> list[dict]:
+def _fetch_one_feed(label: str, feed_url: str, cutoff: datetime) -> list[dict]:
     """Fetch a single RSS feed and return normalized items within the window."""
     try:
-        feed = feedparser.parse(url)
+        resp = requests.get(feed_url, timeout=FETCH_TIMEOUT_SECONDS,
+                            headers={"User-Agent": "DailyBriefingBot/1.0"})
+        resp.raise_for_status()
+        entries = _parse_feed_xml(resp.text)
     except Exception as exc:
         logger.warning("Could not parse feed '%s': %s", label, exc)
         return []
 
     items = []
-    for entry in feed.entries:
-        pub = _parse_feed_time(entry)
-        # Drop items outside the 48-hour window; keep items with no date
-        # (rare but real) so we don't silently lose fresh stories.
+    for entry in entries:
+        pub = entry["published"]
         if pub is not None and pub < cutoff:
             continue
 
-        url = entry.get("link", "")
-
         items.append({
             "title":        _strip_html(entry.get("title", "")).strip(),
-            "url":          url,
+            "url":          entry.get("link", ""),
             "source_label": label,
             "published":    pub.isoformat() if pub else "",
             "snippet":      _strip_html(entry.get("summary", "")).strip(),
@@ -208,14 +266,17 @@ def fetch_direct_feeds(cutoff: datetime) -> list[dict]:
     items = []
     for label, feed_url in DIRECT_RSS_FEEDS:
         try:
-            feed = feedparser.parse(feed_url)
+            resp = requests.get(feed_url, timeout=FETCH_TIMEOUT_SECONDS,
+                                headers={"User-Agent": "DailyBriefingBot/1.0"})
+            resp.raise_for_status()
+            entries = _parse_feed_xml(resp.text)
         except Exception as exc:
             logger.warning("Could not parse direct feed '%s': %s", label, exc)
             continue
 
         count = 0
-        for entry in feed.entries:
-            pub = _parse_feed_time(entry)
+        for entry in entries:
+            pub = entry["published"]
             if pub is not None and pub < cutoff:
                 continue
             url = entry.get("link", "")
