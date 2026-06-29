@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/06/29/south-korean-tech-giants-commit-over-550b-to-ease-ramageddon/",
+    "title": "South Korean tech giants commit over $550B to ease 'RAMageddon'",
+    "date": "2026-06-29",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/29/anthropic-and-gov-newsom-forge-deal-allowing-california-government-to-use-claude-at-half-price/",
+    "title": "Anthropic and Gov. Newsom forge deal allowing California government to use Claude at half price",
+    "date": "2026-06-29",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/29/chamath-palihapitiya-raises-135m-series-a-for-his-ai-coding-startup-takes-ceo-role/",
+    "title": "Chamath Palihapitiya raises $135M Series A for his AI coding startup, takes CEO role",
+    "date": "2026-06-29",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/06/in-a-bold-move-rocket-lab-acquires-iridium-communications/",
+    "title": "In a bold move, Rocket Lab acquires Iridium Communications",
+    "date": "2026-06-29",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [],
+    "why_matters": ""
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/jun/29/supreme-court-geofence-warrants-case-decision",
+    "title": "US Supreme Court rules geofence warrants require constitutional protections",
+    "date": "2026-06-29",
+    "run": 1,
+    "source_label": "The Guardian",
+    "themes": [],
+    "why_matters": ""
+  }
+]
