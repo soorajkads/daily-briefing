@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "url": "https://www.technologyreview.com/2026/06/30/1139987/claude-science-is-anthropics-newest-flagship-product/",
+    "title": "Claude Science is Anthropic’s newest flagship product",
+    "date": "2026-07-01",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "AI",
+      "Science"
+    ],
+    "why_matters": "For founders building in biotech or pharma, this signals AI agents are becoming genuine research collaborators, not just coding tools — lowering the bar to run serious computational science without a large in-house team."
+  },
+  {
+    "url": "https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/",
+    "title": "For first time, a cell built from scratch grows and divides",
+    "date": "2026-07-01",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "This is a landmark proof-of-concept for synthetic biology — a lab-built genetic and division system with a known, editable parts list could eventually be steered toward new biofuels, drugs, and materials."
+  },
+  {
+    "url": "https://techcrunch.com/2026/06/30/realta-fusion-generates-electricity-directly-from-a-fusion-reaction-an-apparent-first/",
+    "title": "Realta Fusion generates electricity directly from a fusion reaction, an apparent first",
+    "date": "2026-07-01",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Direct energy conversion attacks fusion's core economic problem — net energy gain — and could shorten the timeline to commercially viable fusion power, a capability shift with civilization-scale implications for energy costs."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation/",
+    "title": "Neocloud Together AI raises $800M, leaps to $8.3B valuation",
+    "date": "2026-07-01",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance",
+      "AI"
+    ],
+    "why_matters": "Confirms open-source models are winning real budget share from closed frontier labs — a data point for any founder weighing expensive proprietary APIs against cheaper open-weight infrastructure."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/01/even-honda-is-pivoting-to-data-centers/",
+    "title": "Even Honda is pivoting to data centers",
+    "date": "2026-07-01",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "When an automaker abandons EVs for grid batteries, it's a live signal of where near-term capital and margin actually sit in the energy transition — a pivot worth watching, not just a car-industry story."
+  }
+]
