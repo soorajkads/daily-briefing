@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://www.tomshardware.com/tech-industry/atomic-semi-rebrands-as-fab2-and-shifts-operations-to-texas",
+    "title": "Jim Keller's startup is building a factory to mass-produce small chip fabs",
+    "date": "2026-07-05",
+    "run": 1,
+    "source_label": "Tom's Hardware",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "It offers a distributed alternative to mega-fabs like Tesla/SpaceX's $119B Terafab, potentially lowering the barrier for hardware startups to prototype custom chips."
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/07/chemical-accidents-rise-as-trump-administration-proposes-weakening-safety-rules/",
+    "title": "Chemical accidents rise as Trump administration proposes weakening safety rules",
+    "date": "2026-07-05",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "A regulatory rollback amid rising accident rates raises the stakes for anyone building or operating chemical-adjacent facilities or supply chains."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/05/amazon-will-stop-accepting-new-customers-for-mechanical-turk/",
+    "title": "Amazon will stop accepting new customers for Mechanical Turk",
+    "date": "2026-07-05",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "One of the original human-in-the-loop data infrastructures for AI is winding down just as LLMs increasingly do the annotation work themselves."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/05/trump-memecoin-investors-lost-3-8-billion-analysis-finds/",
+    "title": "Trump memecoin investors lost $3.8 billion, analysis finds",
+    "date": "2026-07-05",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "It's a stark illustration of retail losses in an unregulated memecoin market at the same time regulators are pulling back oversight."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260626030430.htm",
+    "title": "A hidden weakness in deadly cancers could lead to powerful new treatments",
+    "date": "2026-07-05",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "It points to a faster path to treatment since it could repurpose already-approved drugs rather than requiring a new one from scratch."
+  }
+]
