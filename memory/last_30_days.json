@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/ai/2026/07/uk-regulator-warns-of-arms-race-to-keep-up-with-ai-use-in-financial-services/",
+    "title": "UK regulator warns of \"arms race\" to keep up with AI use in financial services",
+    "date": "2026-07-06",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy",
+      "AI"
+    ],
+    "why_matters": "A major financial regulator is openly admitting it's behind AI's growth in personal finance — a preview of the oversight fights coming to any AI product touching money."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/06/microsoft-lays-off-nearly-5000-employees-across-xbox-commercial-sales/",
+    "title": "Microsoft lays off nearly 5,000 employees across Xbox, commercial sales",
+    "date": "2026-07-06",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business",
+      "AI"
+    ],
+    "why_matters": "One of the largest tech employers is restructuring around AI-driven enterprise deployment even while insisting AI isn't the direct cause of cuts — a distinction that will matter less than the headcount trend."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/06/260624025506.htm",
+    "title": "Scientists may have finally solved the black hole information paradox",
+    "date": "2026-07-06",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A single theoretical framework claiming to unify two of physics' biggest open problems — information loss in black holes and the origin of particle mass — is a big claim worth watching as it gets tested."
+  },
+  {
+    "url": "https://news.bloomberglaw.com/us-law-week/doj-closing-abbott-labs-case-spurs-wider-corporate-crime-retreat",
+    "title": "DOJ Closing Abbott Labs Case Spurs Wider Corporate Crime Retreat",
+    "date": "2026-07-06",
+    "run": 1,
+    "source_label": "Bloomberg Law (via Hacker News)",
+    "themes": [
+      "Policy",
+      "Business"
+    ],
+    "why_matters": "A visible shift toward leniency in corporate health-and-safety enforcement changes the risk calculus for any company weighing compliance costs against expansion plans."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/",
+    "title": "Almost 90 new unicorns have been minted so far this year — here they are",
+    "date": "2026-07-06",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance",
+      "AI"
+    ],
+    "why_matters": "The sheer breadth and pace of billion-dollar valuations signals just how much capital is chasing AI-adjacent bets right now — useful context for gauging where investor appetite (and competition) will be fiercest."
+  }
+]
