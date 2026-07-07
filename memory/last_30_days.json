@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/ai/2026/07/facing-us-export-controls-chinas-deepseek-plans-to-make-its-own-chips/",
+    "title": "Facing US export controls, China's DeepSeek plans to make its own chips",
+    "date": "2026-07-07",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "US export controls are pushing China's AI leaders to build their own chip supply chains, reshaping who controls the compute AI runs on."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260701205006.htm",
+    "title": "AI just supercharged the race to find room temperature superconductors",
+    "date": "2026-07-07",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A room-temperature superconductor would cut global energy consumption and reshape computing, power grids, and data centers."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/07/ai-law-startup-norm-raises-120m-hits-unicorn-valuation/",
+    "title": "AI law startup Norm raises $120M, hits unicorn valuation",
+    "date": "2026-07-07",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A $1.2B valuation for an outcome-priced, agent-run law firm signals investors betting AI agents can restructure how professional services are billed and delivered."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/06/us-investors-will-soon-get-access-to-sk-hynix-another-memory-maker-riding-the-ai-boom/",
+    "title": "US investors will soon get access to SK Hynix, another memory maker riding the AI boom",
+    "date": "2026-07-07",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "The AI boom's biggest bottleneck may be memory chips, not GPUs -- it's already raising real-world prices (Apple cited it in raising Mac and iPad prices)."
+  },
+  {
+    "url": "https://arstechnica.com/features/2026/07/robot-workers-rising-how-ai-may-drive-general-purpose-autonomy-in-robotics/",
+    "title": "How AI could enable autonomous robot workers in workplaces—and maybe homes",
+    "date": "2026-07-07",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "If general-purpose robot autonomy compounds the way software AI did, physical labor -- not just knowledge work -- becomes automatable within reach of today's founders."
+  }
+]
