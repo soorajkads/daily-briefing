@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/08/spacexai-releases-grok-4-5-which-elon-describes-as-an-opus-class-model/",
+    "title": "SpaceXAI releases Grok 4.5, which Elon describes as an 'Opus-class model'",
+    "date": "2026-07-08",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "If the efficiency claims hold up, the price war on frontier-model tokens just got sharper, changing what's economical to build with AI."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/supreme-court-lets-texas-enforce-age-verification-law-on-app-stores/",
+    "title": "SCOTUS lets Texas enforce app store law that Big Tech calls \"censorship regime\"",
+    "date": "2026-07-08",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "A green light for state-level app store age-verification rules mid-litigation, which other states weighing similar laws will watch closely."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/08/blue-origin-reportedly-raising-10b-at-130b-valuation/",
+    "title": "Blue Origin reportedly raising $10B at $130B valuation",
+    "date": "2026-07-08",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "Investors are still betting big on space infrastructure, including orbital data centers, even through a public rocket failure."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/08/apple-to-produce-made-in-america-wireless-chips-with-broadcom/",
+    "title": "Apple to produce Made in America wireless chips with Broadcom",
+    "date": "2026-07-08",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "A concrete data point on what 'reshoring' actually buys: billions in domestic chip manufacturing for a comparatively modest number of jobs."
+  },
+  {
+    "url": "https://cyberinsider.com/eu-now-one-step-away-from-reviving-private-message-scanning-rules/",
+    "title": "EU now one step away from reviving private message scanning rules",
+    "date": "2026-07-08",
+    "run": 1,
+    "source_label": "Hacker News (via CyberInsider)",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "A near-term test of how far the EU will let platforms scan private communications, with stakes for any product handling EU messaging or encryption."
+  }
+]
