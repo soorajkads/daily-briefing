@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/09/anthropic-openai-and-spacex-are-bigger-than-the-last-25-years-of-tech-exits/",
+    "title": "Anthropic, OpenAI, and SpaceX are bigger than the last 25 years of tech exits",
+    "date": "2026-07-09",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "The scale of capital now concentrated in a handful of AI and space companies is reshaping what \"big exit\" means and where venture money will chase next."
+  },
+  {
+    "url": "https://www.proactiveinvestors.com/companies/news/1095178/deepseek-makes-pivot-that-should-put-silicon-valley-on-high-alert-1095178.html",
+    "title": "DeepSeek aims to make its own AI chip",
+    "date": "2026-07-09",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "It shows China's AI industry adapting to chip export controls by co-designing models and hardware together, rather than trying to match Nvidia head-on."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/09/metas-new-ai-chips-will-begin-production-in-september/",
+    "title": "Meta's new AI chips will begin production in September",
+    "date": "2026-07-09",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "Every major AI lab and hyperscaler is now racing to build its own silicon, signaling that custom chips — not just better models — are becoming a core competitive lever."
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/07/humanoid-robots-controlled-by-surgeons-did-world-first-operation-on-live-pigs/",
+    "title": "Humanoid robots controlled by surgeons did world-first operation on live pigs",
+    "date": "2026-07-09",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "If proven clinically viable, cheap humanoid robots could bring robotic-assisted surgery to rural clinics and remote settings that could never afford dedicated surgical robots."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/09/paris-based-ai-voice-startup-gradium-raises-100m-seed-backed-by-nvidia/",
+    "title": "Paris-based AI voice startup Gradium raises $100M seed, backed by Nvidia",
+    "date": "2026-07-09",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "It shows continued large seed-stage bets on voice AI as a distinct category, and European AI startups increasingly following talent and capital to Silicon Valley."
+  }
+]
