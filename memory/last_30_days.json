@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/apple-sues-openai-after-ex-engineer-allegedly-used-bug-to-steal-trade-secrets/",
+    "title": "Apple sues OpenAI after ex-engineer allegedly used bug to steal trade secrets",
+    "date": "2026-07-13",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A messy trade-secrets fight shows how fiercely device makers now guard hardware IP as AI labs push into consumer hardware."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/states-sue-to-block-paramount-wbd-merger-that-was-approved-by-trump-admin/",
+    "title": "States sue to block Paramount/WBD merger that was approved by Trump admin",
+    "date": "2026-07-13",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "Shows federal antitrust approval no longer guarantees a mega-merger closes cleanly — state attorneys general are becoming a second gate."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/13/investors-send-general-fusion-soaring-in-debut-as-first-publicly-traded-fusion-company/",
+    "title": "Investors send General Fusion soaring in debut as first publicly traded fusion company",
+    "date": "2026-07-13",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Public markets are now pricing fusion power as an investable category, not just a research bet — a credibility milestone for the sector."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/07/13/1140343/what-anthropics-latest-ai-discovery-does-and-doesnt-show/",
+    "title": "What Anthropic’s latest AI discovery does—and doesn’t—show",
+    "date": "2026-07-13",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A genuine new interpretability tool for peering inside frontier models, but its practical use for catching bad behavior remains unproven."
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/07/simulating-everything-sort-of-the-promise-and-limits-of-world-models/",
+    "title": "Simulating everything, sort of: The promise and limits of world models",
+    "date": "2026-07-13",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "Signals real capital and research attention shifting to a category beyond chat-based LLMs."
+  }
+]
