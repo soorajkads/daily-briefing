@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/15/stripe-and-advent-reportedly-offered-to-buy-paypal-for-around-53-4b/",
+    "title": "Stripe and Advent reportedly offered to buy PayPal for around $53.4B",
+    "date": "2026-07-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "A $53B combination of two of digital payments' biggest platforms would reshape competitive dynamics across e-commerce and fintech infrastructure — the rails most online businesses build on."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/",
+    "title": "Anthropic, Blackstone bet the next trillion-dollar AI business is implementation, not just models",
+    "date": "2026-07-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business",
+      "AI"
+    ],
+    "why_matters": "Two frontier AI labs are now betting the bigger AI business is deploying models inside companies, not selling smarter models — a signal of where real enterprise value and moat may form."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/new-york-is-the-first-state-to-impose-a-data-center-moratorium/",
+    "title": "New York bans data center construction for a year, rattling AI industry",
+    "date": "2026-07-15",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "It's the first statewide construction moratorium on data centers in the US — a regulatory precedent other states could copy just as AI's power and land demands are peaking."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/15/thinking-machines-amps-up-its-bet-against-one-size-fits-all-ai-with-its-first-open-model-inkling/",
+    "title": "Thinking Machines amps up its bet against one-size-fits-all AI with its first open model, Inkling",
+    "date": "2026-07-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "It's a direct bet against the 'one model fits everyone' approach of OpenAI, Anthropic and Google — if enterprises can cheaply customize open weights themselves, it changes who captures value in AI."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/15/india-bets-billions-on-breaking-chinas-grip-on-smartphone-manufacturing/",
+    "title": "India bets billions on breaking China's grip on smartphone manufacturing",
+    "date": "2026-07-15",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business",
+      "Policy"
+    ],
+    "why_matters": "A roughly $20B combined bet signals India is moving past 'final assembly' toward owning more of the supply chain — a structural shift in where global electronics manufacturing capacity gets built next."
+  }
+]
