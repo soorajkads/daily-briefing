@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://www.kimi.com/blog/kimi-k3",
+    "title": "Kimi K3: Open Frontier Intelligence",
+    "date": "2026-07-16",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "An open model is now closing in on frontier capability, lowering the cost of building serious AI products without depending on a single closed API."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/16/ubers-14-8b-delivery-hero-deal-would-nearly-double-its-global-footprint/",
+    "title": "Uber’s $14.8B Delivery Hero deal would nearly double its global footprint",
+    "date": "2026-07-16",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A deal this size resets the competitive map for delivery and mobility platforms outside China, and shows how much capital is still moving into consolidation plays."
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/07/energy-ipos-surge-as-investors-hunt-for-ways-to-play-ai-boom/",
+    "title": "Energy IPOs surge as investors hunt for ways to play AI boom",
+    "date": "2026-07-16",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "Energy access, not chips, is becoming the binding constraint on AI's growth — a signal for where capital and building opportunity are shifting next."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260715083523.htm",
+    "title": "Quantum breakthrough links light and magnetism in atomically thin materials",
+    "date": "2026-07-16",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Materials that couple light and magnetism directly could underpin faster, lower-power memory and quantum-networking hardware down the line."
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFhRVWNJdnk0Q2RaOEdzdHExMnRlQWZ0NlVJdDU3VVBIa1hIVjIwNW9vekc0eDU1aGJ5SFJ2bHR2cUQzei1qcTNWWnFPQlY2Vl90RnQ3Z2Znem90NU83Nzl1Y2UxZHhMWW9nbTZvdnF4UHhkM20wTVhEMkhtRS0tZHlaZjc2eFB4OGRUakx0c0QxVHQyNHpPTVgyMGJjNF80RV9tQUlobGJ4Tm1BZDlWRDVyVTE0OEtYemhXUnlaYjRlR1Ba?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "title": "EU forces Google to share search data and open Android to rival AI companies - The Washington Post",
+    "date": "2026-07-16",
+    "run": 1,
+    "source_label": "Tech Business",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "If accurate, this would be a major antitrust move reshaping how AI competitors can access Google's search data and Android platform."
+  }
+]
