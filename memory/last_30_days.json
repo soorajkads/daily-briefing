@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/gadgets/2026/07/its-official-eu-will-force-google-to-share-search-data-and-open-up-ai-on-android/",
+    "title": "It's official: EU will force Google to share search data and open up AI on Android",
+    "date": "2026-07-17",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy",
+      "AI"
+    ],
+    "why_matters": "A major regulator can now force a Big Tech platform to give AI rivals equal footing on its OS — a template other jurisdictions may copy as the AI-assistant race intensifies."
+  },
+  {
+    "url": "https://www.kimi.com/blog/kimi-k3",
+    "title": "Kimi K3: Open Frontier Intelligence",
+    "date": "2026-07-17",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "An open model just closed most of the gap to the top proprietary AI labs and can autonomously do multi-day engineering and research work — lowering the barrier to building on frontier AI rather than renting it."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/17/nuclear-startup-valar-atomics-in-talks-to-raise-new-funding-at-6b-valuation/",
+    "title": "Nuclear startup Valar Atomics in talks to raise new funding at $6B valuation",
+    "date": "2026-07-17",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance",
+      "Technology"
+    ],
+    "why_matters": "Nuclear power is becoming a direct line item in AI infrastructure deals, not just a policy talking point — a sign of where energy capital is flowing to feed data-center demand."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/17/agility-robotics-plants-its-flag-in-teslas-backyard/",
+    "title": "Agility Robotics plants its flag in Tesla's backyard",
+    "date": "2026-07-17",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "Humanoid robots are already earning revenue in real warehouses, not just demos — the commercial race is arriving faster than \"someday\" timelines suggested."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260715083527.htm",
+    "title": "Earth has a natural thermostat and scientists finally know how it works",
+    "date": "2026-07-17",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A newly identified planetary feedback mechanism helps explain how Earth has avoided runaway warming or cooling for tens of millions of years — a baseline for understanding today's much faster, human-driven climate changes."
+  }
+]
