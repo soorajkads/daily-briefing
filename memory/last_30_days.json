@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/",
+    "title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+    "date": "2026-07-18",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "Suggests frontier models can now produce genuinely new, formally-verified math results, not just solve textbook problems — a shift in what research assistance can mean."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/17/nuclear-startup-valar-atomics-in-talks-to-raise-new-funding-at-6b-valuation/",
+    "title": "Nuclear startup Valar Atomics in talks to raise new funding at $6B valuation",
+    "date": "2026-07-18",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "AI's power demand is pulling serious venture capital into next-generation nuclear energy — a bet that data centers, not utilities, drive the next reactor wave."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/",
+    "title": "Databricks hits $188B valuation, extending its run as AI’s favorite second act",
+    "date": "2026-07-18",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "One of the clearest signs yet that investors are pricing 'AI transformation,' not just AI-native startups, at eye-watering multiples."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/17/apple-and-google-ordered-to-purge-nudify-apps-from-app-stores/",
+    "title": "Apple and Google ordered to purge ‘nudify’ apps from App Stores",
+    "date": "2026-07-18",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "A concrete legal test of whether app-store gatekeepers can be held responsible for AI tools built for abuse, not just ones they merely host."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260716023601.htm",
+    "title": "NASA’s James Webb catches a supermassive black hole feeding",
+    "date": "2026-07-18",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "First direct observational link between a black hole's jets and the fuel that keeps feeding it — closing a decades-old piece of galaxy-evolution physics."
+  }
+]
