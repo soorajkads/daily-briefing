@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://stephen.bochinski.dev/blog/2026/07/18/the-kimi-k3-moment/",
+    "title": "The Kimi K3 Moment",
+    "date": "2026-07-19",
+    "run": 1,
+    "source_label": "Hacker News (developer blog: stephen.bochinski.dev)",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "If open-weight models genuinely match closed frontier models on real coding work at a fraction of the price, the cost calculus for any founder building AI-powered products just shifted hard toward open models."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/",
+    "title": "Databricks hits $188B valuation, extending its run as AI's favorite second act",
+    "date": "2026-07-19",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A five-fold valuation jump in under two years shows investors are pricing in a permanent shift toward AI-native infrastructure — and that enterprises are actively choosing cheaper open models over proprietary ones to control costs."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260716023603.htm",
+    "title": "New AI blood test predicts heart disease 15 years early",
+    "date": "2026-07-19",
+    "run": 1,
+    "source_label": "Science Daily (source: University of Hong Kong)",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "This is a concrete example of AI turning cheap, existing data (a blood test) into a predictive diagnostic years ahead of symptoms — a template for where AI-driven preventive medicine is heading."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260716023601.htm",
+    "title": "NASA's James Webb catches a supermassive black hole feeding",
+    "date": "2026-07-19",
+    "run": 1,
+    "source_label": "Science Daily (source: Michigan State University)",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "This closes a decades-old gap in understanding how the universe's biggest black holes sustain themselves, and it's a showcase of what JWST's resolution now makes observable that wasn't before."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/19/nonprofit-current-ai-is-racing-to-build-the-world-wide-web-of-ai-free-for-all/",
+    "title": "Nonprofit Current AI is racing to build the World Wide Web of AI, free for all",
+    "date": "2026-07-19",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "A serious, well-funded attempt to build AI as public infrastructure rather than proprietary product is a macro bet that could reshape who gets to build on top of AI, especially outside English-speaking, well-resourced markets."
+  }
+]
