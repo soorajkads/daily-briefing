@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/20/google-is-working-on-a-new-ai-chip-designed-to-make-gemini-more-efficient/",
+    "title": "Google is working on a new AI chip designed to make Gemini more efficient",
+    "date": "2026-07-20",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI",
+      "Technology"
+    ],
+    "why_matters": "Chip efficiency, not just model quality, is becoming the real competitive battleground in AI, and the leading labs are racing to control their own hardware stack rather than depend on Nvidia."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/20/judge-pauses-110b-paramount-warner-bros-merger/",
+    "title": "Judge pauses $110B Paramount-Warner Bros. merger",
+    "date": "2026-07-20",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business",
+      "Policy"
+    ],
+    "why_matters": "One of the largest media mergers in years is now genuinely at risk from state-level antitrust action, a reminder that even federally cleared megadeals face real legal exposure."
+  },
+  {
+    "url": "https://werd.io/american-ai-is-locked-down-and-proprietary-its-losing/",
+    "title": "China's open-weights AI strategy is winning",
+    "date": "2026-07-20",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "AI",
+      "Business"
+    ],
+    "why_matters": "If open Chinese models keep closing the capability gap while staying free to use and modify, they could become the default infrastructure layer many startups build on, regardless of where they're headquartered."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/aliexpress-fined-625m-for-failing-to-remove-unsafe-toys-dangerous-cosmetics/",
+    "title": "AliExpress hit with record $625M fine after failing to make EU-ordered fixes",
+    "date": "2026-07-20",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy",
+      "Business"
+    ],
+    "why_matters": "This is the EU's largest DSA enforcement action to date, signaling regulators will impose serious financial penalties on platform moderation failures, not just warnings."
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/07/indias-first-privately-developed-rocket-reaches-orbit-on-dramatic-debut-launch/",
+    "title": "India's first privately developed rocket reaches orbit on dramatic debut launch",
+    "date": "2026-07-20",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Technology",
+      "Science"
+    ],
+    "why_matters": "A successful first orbital launch by a private Indian rocket company signals India's commercial space sector can now compete for the small-satellite launch market long dominated by players like Rocket Lab."
+  }
+]
