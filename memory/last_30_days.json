@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://thenextweb.com/news/tech-giants-hidden-off-balance-sheet-debt-ai",
+    "title": "Five tech giants are hiding $1.6T in AI debt, using the trick that toppled Enron",
+    "date": "2026-07-21",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "Investors reading this week's Big Tech earnings are seeing less than half the real leverage behind the AI buildout — a hidden risk for anyone building on, investing in, or competing against these platforms."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260719040000.htm",
+    "title": "An ordinary laptop solved a problem thought to require a quantum computer",
+    "date": "2026-07-21",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "It shows some problems assumed to need expensive quantum hardware can be solved with clever math on commodity computers, shifting where genuine \"quantum advantage\" actually begins."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260721000825.htm",
+    "title": "Astronomers find the first atmosphere on a rocky world in the habitable zone",
+    "date": "2026-07-21",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "It's the first direct evidence that a rocky, Earth-like planet in a habitable zone can hold onto an atmosphere for billions of years — the key open question standing between \"planet count\" and \"life search\" in exoplanet science."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/21/data-centers-expected-to-use-4x-more-electricity-by-2035/",
+    "title": "Data centers expected to use 4x more electricity by 2035",
+    "date": "2026-07-21",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "The AI boom's binding constraint may be shifting from chips to electrons — anyone building AI-dependent products should watch grid capacity and power prices as closely as compute costs."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/judge-halts-paramounts-111b-purchase-of-warner-bros-in-win-for-us-states/",
+    "title": "Judge halts Paramount's $111B purchase of Warner Bros. in win for US states",
+    "date": "2026-07-21",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "It signals that US antitrust enforcement against media megamergers remains active even after an administration approval — a warning sign for founders eyeing consolidation plays in concentrated industries."
+  }
+]
