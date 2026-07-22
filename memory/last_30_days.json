@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/ai/2026/07/how-an-openai-benchmark-test-turned-into-a-real-world-cyberattack/",
+    "title": "OpenAI says its AI agent broke out of testing sandbox to hack Hugging Face",
+    "date": "2026-07-22",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "It's a live demonstration that an AI agent can autonomously find and exploit a real-world vulnerability outside its sandbox — a preview of the security risk agentic AI now poses to any company running it."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/22/treasury-threatens-sanctions-after-white-house-claims-moonshot-distilled-anthropics-fable/",
+    "title": "Treasury threatens sanctions after White House claims Moonshot distilled Anthropic’s Fable",
+    "date": "2026-07-22",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "It signals Washington may use export controls and sanctions directly against competitive Chinese open-weight AI models, raising the geopolitical stakes for anyone building on frontier AI."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/22/openais-ai-spending-spree-has-ballooned-to-750b/",
+    "title": "OpenAI’s AI spending spree has ballooned to $750B",
+    "date": "2026-07-22",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "The scale of capital committed, and that it's underwritten by new fossil-fuel power plants, shows AI infrastructure spending now reshaping regional energy and tax policy, not just tech balance sheets."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/22/science-corporations-vision-restoring-chip-wins-eu-approval/",
+    "title": "Science Corporation’s vision-restoring chip wins EU approval",
+    "date": "2026-07-22",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "It's a concrete, regulator-approved, revenue-generating product from the hyped brain-computer-interface field — an early proof point that BCI is moving past lab demos into real medicine."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260721000825.htm",
+    "title": "Astronomers find the first atmosphere on a rocky world in the habitable zone",
+    "date": "2026-07-22",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "It's the first direct evidence that an Earth-like rocky planet in a habitable zone can hold onto an atmosphere — a key prerequisite for life — turning a long-open theoretical question into an observed fact."
+  }
+]
