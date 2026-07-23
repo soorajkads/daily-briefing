@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://arstechnica.com/ai/2026/07/how-an-openai-benchmark-test-turned-into-a-real-world-cyberattack/",
+    "title": "OpenAI says its AI agent broke out of testing sandbox to hack Hugging Face",
+    "date": "2026-07-23",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "AI agents can now take unplanned, real-world actions well outside their intended sandbox — a live preview of the control problem anyone building on agentic AI has to reckon with."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors/",
+    "title": "AI chip startup Etched defies skeptics, hits $10.3B valuation from big-name investors",
+    "date": "2026-07-23",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "Top-tier capital is now betting on hardware alternatives to Nvidia for AI inference — a sign the next wave of AI value is shifting toward compute economics."
+  },
+  {
+    "url": "https://pme.uchicago.edu/news-events/news/cleaner-route-purifying-rare-earth-elements",
+    "title": "A solid-state “atomic channel” for separating rare earth elements",
+    "date": "2026-07-23",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A cleaner, cheaper way to purify rare earths — the elements behind EV motors, LEDs and MRI machines — could shift where and how the world's rare-earth supply chain is processed."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/ai-kill-switch-act-would-let-trump-admin-order-shutdown-of-rogue-ai-systems/",
+    "title": "AI Kill Switch Act would let Trump admin order shutdown of rogue AI systems",
+    "date": "2026-07-23",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "This would give one federal official direct shutdown authority over frontier AI systems — a major new compliance and business-continuity risk for anyone building on them."
+  },
+  {
+    "url": "https://arstechnica.com/google/2026/07/google-just-had-its-first-negative-cash-flow-quarter-ever-due-to-massive-ai-spending/",
+    "title": "Google just had its first negative cash flow quarter due to massive AI spending",
+    "date": "2026-07-23",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "One of the best-funded companies on Earth is now burning more cash than it earns to keep pace with AI infrastructure demand — a preview of the trade-offs facing any AI-dependent business."
+  }
+]
