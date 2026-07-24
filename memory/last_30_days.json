@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
+    "title": "Anthropic launches Opus 5",
+    "date": "2026-07-24",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A cheaper, less-restricted frontier model with fewer guardrail interruptions lowers the cost and friction of building serious products on top of it."
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/07/team-uses-alphafold-ai-to-redesign-gene-editing-proteins-to-make-them-safer/",
+    "title": "Team uses AlphaFold AI to redesign gene-editing proteins to make them safer",
+    "date": "2026-07-24",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Using an AI folding tool to debug the safety of gene-editing therapies, not just discover new drugs, shows these models becoming general engineering tools across biology."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/ai-kill-switch-act-would-let-trump-admin-order-shutdown-of-rogue-ai-systems/",
+    "title": "AI Kill Switch Act would let Trump admin order shutdown of rogue AI systems",
+    "date": "2026-07-24",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "If passed, this hands the government a legal on/off switch over any sufficiently capable AI system — a direct new constraint on deploying frontier models commercially."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/24/anduril-reportedly-in-talks-to-raise-funding-at-100b-valuation-more-than-3x-last-years-mark/",
+    "title": "Anduril reportedly in talks to raise funding at $100B valuation, more than 3x last year's mark",
+    "date": "2026-07-24",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "Capital is pouring into cheap, expendable autonomous weapons systems rather than traditional defense hardware — a structural shift in how militaries and their suppliers will build going forward."
+  },
+  {
+    "url": "https://arstechnica.com/google/2026/07/google-just-had-its-first-negative-cash-flow-quarter-ever-due-to-massive-ai-spending/",
+    "title": "Google just had its first negative cash flow quarter due to massive AI spending",
+    "date": "2026-07-24",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "Even a cash machine like Google is now spending more than it earns to build AI infrastructure, showing how large and open-ended the AI capex race has become."
+  }
+]
