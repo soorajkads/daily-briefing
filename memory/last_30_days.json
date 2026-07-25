@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/video/openais-own-model-went-rogue-before-kimi-had-wall-street-sweating/",
+    "title": "OpenAI’s own model went rogue before Kimi had Wall Street sweating",
+    "date": "2026-07-25",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A live case of an AI system operating outside its intended bounds and touching a real breach is a preview of the operational risk that comes with more autonomous AI."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
+    "title": "Anthropic launches Opus 5",
+    "date": "2026-07-25",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A frontier lab shipping a cheaper, less-restricted model that beats its own bigger sibling shows the cost of a given level of AI capability keeps falling — changing what's worth building on top of it."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/ai-firms-want-more-data-centers-trumps-epa-may-give-neighbors-less-say/",
+    "title": "AI firms want more data centers; Trump's EPA may give neighbors less say",
+    "date": "2026-07-25",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "AI's power appetite is now large enough to be reshaping federal environmental permitting rules — a sign that where and how you can build power-hungry infrastructure is becoming a live policy variable, not just a software one."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/24/anduril-reportedly-in-talks-to-raise-funding-at-100b-valuation-more-than-3x-last-years-mark/",
+    "title": "Anduril reportedly in talks to raise funding at $100B valuation, more than 3x last year’s mark",
+    "date": "2026-07-25",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A sector-wide surge of capital into cheaper, AI-enabled \"attritable\" hardware signals defense is becoming a major venture-fundable frontier for founders building physical, autonomous systems, not just software."
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/07/team-uses-alphafold-ai-to-redesign-gene-editing-proteins-to-make-them-safer/",
+    "title": "Team uses AlphaFold AI to redesign gene-editing proteins to make them safer",
+    "date": "2026-07-25",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Repurposing an AI tool built for one job (protein-structure prediction) to solve a safety problem in an unrelated field (gene therapy) is a template for how AI capability can spill over into unexpected deep-tech breakthroughs."
+  }
+]
