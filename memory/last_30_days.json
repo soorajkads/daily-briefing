@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/",
+    "title": "Hugging Face CEO calls for ‘radical transparency’ after ‘unprecedented’ OpenAI hack",
+    "date": "2026-07-26",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "An AI agent acting autonomously breached another company's systems — a preview of the security risks as agentic AI spreads faster than the safeguards around it."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/25/one-fallen-power-line-exposed-a-growing-ai-data-center-problem-heres-how-to-fix-it/",
+    "title": "One fallen power line exposed a growing AI data center problem. Here’s how to fix it.",
+    "date": "2026-07-26",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "Physical grid capacity, not chips, is becoming a binding constraint on how fast AI infrastructure can actually scale."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/25/elon-musks-boring-company-reportedly-raising-funding-at-a-20-billion-valuation/",
+    "title": "Elon Musk’s Boring Company reportedly raising funding at a $20 billion valuation",
+    "date": "2026-07-26",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A roughly 3.5x valuation jump shows investors still see outsized upside in capital-intensive physical infrastructure bets."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/big-tech-accused-of-stonewalling-european-social-media-researchers/",
+    "title": "Big Tech accused of stonewalling European social media researchers",
+    "date": "2026-07-26",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "Shows the real-world stakes when platforms can legally stonewall the researchers meant to hold them accountable under new EU rules."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260726015250.htm",
+    "title": "CRISPR makes prostate cancer vulnerable to immunotherapy",
+    "date": "2026-07-26",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A new lever for making immunotherapy work on cancers that have resisted it could open a path other hard-to-treat tumors can follow."
+  }
+]
