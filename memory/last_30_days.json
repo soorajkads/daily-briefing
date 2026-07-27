@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research/",
+    "title": "Ilya Sutskever’s Safe Superintelligence partners with Nvidia to scale its AI research",
+    "date": "2026-07-27",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A well-funded, safety-first lab is now betting billions on raw compute scale — a sign that alignment-focused research is graduating from a side concern to a capital-intensive race of its own."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/27/antares-raises-470m-to-build-nuclear-reactors-for-the-u-s-military/",
+    "title": "Antares raises $470M to build nuclear reactors for the US military",
+    "date": "2026-07-27",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "AI's power appetite is now pulling serious venture capital into nuclear energy — a sign that compute, power, and capital are converging into a single infrastructure race worth building or investing around."
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/07/despite-recent-successes-rapid-reuse-of-starship-remains-a-tough-nut-to-crack/",
+    "title": "Experts warn current Starship heat shield tech is a \"dead end\" for rapid reuse",
+    "date": "2026-07-27",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Rapid, cheap reusability is the entire economic premise behind Starship's promise to slash launch costs — if the heat shield stays unsolved, that promise stalls no matter how well everything else works."
+  },
+  {
+    "url": "https://arstechnica.com/tech-policy/2026/07/5th-circuit-blocks-texas-law-requiring-websites-to-filter-harmful-speech/",
+    "title": "5th Circuit blocks Texas law requiring websites to filter \"harmful\" speech",
+    "date": "2026-07-27",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "Draws a live legal line for platform builders: age-verification rules are surviving court challenges, but content-filtering mandates are not — relevant for anyone building consumer or minor-facing products."
+  },
+  {
+    "url": "https://www.bbc.com/news/articles/c9q9w3x9qn2o",
+    "title": "Chinese chipmaker shares surge 470%",
+    "date": "2026-07-27",
+    "run": 1,
+    "source_label": "BBC News",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "Memory chips are becoming a real bottleneck and profit center of the AI boom, and China's push for chip self-reliance is now producing globally significant, well-funded competitors."
+  }
+]
