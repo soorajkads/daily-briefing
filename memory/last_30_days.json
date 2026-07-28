@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/28/recursive-superintelligence-signs-400-compute-deal-with-amazon/",
+    "title": "Recursive Superintelligence signs $410M compute deal with Amazon",
+    "date": "2026-07-28",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "Shows how capital for frontier AI is shifting from staff to raw compute, and how fast self-improving-AI startups are scaling deals with cloud giants."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/07/27/1140724/the-path-to-artificial-superintelligence/",
+    "title": "The path to artificial superintelligence",
+    "date": "2026-07-28",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A vendor's roadmap for what comes after single-model scaling — coordinated multi-agent systems — a preview of the interoperability layer that could underpin next-generation AI products."
+  },
+  {
+    "url": "https://www.lji.org/news-events/news/post/new-hiv-vaccine-shows-unprecedented-success-in-preclinical-study/",
+    "title": "New HIV vaccine shows unprecedented success in preclinical study",
+    "date": "2026-07-28",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A structural breakthrough in vaccine design — training the immune system's maturation process directly — that could generalize beyond HIV to other fast-mutating pathogens."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/07/27/1140798/laser-nuclear-enrichment/",
+    "title": "How lasers could help provide fuel for nuclear reactors",
+    "date": "2026-07-28",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A capability shift in nuclear fuel supply — cheaper enrichment tech plus pressure on Russian uranium could unlock more available nuclear power for the AI-driven demand surge."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/28/data-centers-may-face-temporary-power-cuts-to-prevent-blackouts-on-largest-us-grid/",
+    "title": "Data centers may face temporary power cuts to prevent blackouts on largest US grid",
+    "date": "2026-07-28",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "A concrete sign that AI's physical energy demands are outrunning grid capacity — a bottleneck that could shape where and how new AI infrastructure gets built."
+  }
+]
