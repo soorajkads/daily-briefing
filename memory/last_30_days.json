@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "url": "https://techcrunch.com/2026/07/29/us-government-bans-new-foreign-made-humanoids-robot-dogs-and-solar-inverters-citing-risks-to-national-security/",
+    "title": "US government bans new foreign-made humanoids, robot dogs, and solar inverters, citing risks to national security",
+    "date": "2026-07-29",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Policy",
+      "Technology"
+    ],
+    "why_matters": "It's the latest in a string of US bans on Chinese hardware (following TikTok, routers, surveillance cameras), extending decoupling into an emerging robotics category before it even matures."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/28/cyera-agrees-to-acquire-oasis-security-for-1b-to-safeguard-proliferating-ai-agents/",
+    "title": "Cyera agrees to acquire Oasis Security for $1B to safeguard proliferating AI agents",
+    "date": "2026-07-29",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business",
+      "AI"
+    ],
+    "why_matters": "A $1B bet that securing AI agents' identities and permissions is becoming its own must-have enterprise security category as agents proliferate."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/07/28/1140853/samsung-chip-workers-exodus-sk-hynix/",
+    "title": "Samsung's chip workers are jumping ship to rival SK Hynix",
+    "date": "2026-07-29",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "Business",
+      "Technology"
+    ],
+    "why_matters": "Whoever wins this talent war stands to gain an edge in HBM memory chips, the component increasingly bottlenecking the AI hardware boom."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/29/thinking-machines-co-founder-lilian-weng-left-the-company-citing-health-reasons-then-joined-openai/",
+    "title": "Thinking Machines co-founder Lilian Weng left the company citing health reasons, then joined OpenAI",
+    "date": "2026-07-29",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A high-profile departure-then-return amid fierce AI-lab talent competition, paired with a rare public signal that OpenAI is resourcing recursive self-improvement work."
+  },
+  {
+    "url": "https://firstprinciples.com/blog-article/ai-system-theo-conjecture-solves-35-year-old-math-conjecture",
+    "title": "Theo Conjecture solves 35-year-old math problem, finds a term no one predicted",
+    "date": "2026-07-29",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "Science",
+      "AI"
+    ],
+    "why_matters": "A concrete case of AI-plus-human iterative discovery producing genuinely new, human-verified mathematics, not just faster computation on known problems."
+  }
+]
