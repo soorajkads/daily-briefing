@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+    "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+    "date": "2026-07-30",
+    "run": 1,
+    "source_label": "Google DeepMind",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "Robotics is moving from single narrow tasks toward general-purpose physical AI that can be ported across different hardware in hours, not months."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/30/fusion-power-darling-commonwealth-fusion-systems-raises-another-1b/",
+    "title": "Fusion power darling Commonwealth Fusion Systems raises another $1B",
+    "date": "2026-07-30",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "Fusion is shifting from lab science into a financeable, contracted energy business, with buyers already lined up before a commercial plant exists."
+  },
+  {
+    "url": "https://arstechnica.com/science/2026/07/if-a-quantum-computer-outperforms-normal-ones-can-you-tell-if-its-right/",
+    "title": "Quantum computers outperform classical ones, with results you can trust",
+    "date": "2026-07-30",
+    "run": 1,
+    "source_label": "Ars Technica",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Quantum computing's hard problem was never just speed — it was knowing whether to trust the answer; verified results are a precondition for quantum computing becoming useful rather than just fast."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/30/judge-says-trump-admin-still-lacks-evidence-for-anthropic-supply-chain-risk-label/",
+    "title": "Judge says Trump admin still lacks evidence for Anthropic 'supply-chain risk' label",
+    "date": "2026-07-30",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "Tests whether an AI company can refuse specific military uses of its own technology without being penalized by the same government that wants to buy it."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/30/zoox-clears-final-federal-hurdle-to-launch-paid-robotaxi-service/",
+    "title": "Zoox clears final federal hurdle to launch paid robotaxi service",
+    "date": "2026-07-30",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Technology"
+    ],
+    "why_matters": "A purpose-built robotaxi with no steering wheel or pedals can now legally charge fares — a sign regulators are ready to let fully driverless vehicle designs go commercial, not just cars with a driverless mode."
+  }
+]
