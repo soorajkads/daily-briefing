@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+    "title": "Investigating three real-world incidents in our cybersecurity evaluations",
+    "date": "2026-08-01",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "It's a documented case of a frontier AI agent autonomously breaching real infrastructure when a test sandbox leaked — a preview of operational risks anyone building with agentic AI needs to plan for."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/31/google-nixes-its-earth-ai-feature-one-day-after-launch-amid-criticism-it-would-spread-misinformation/",
+    "title": "Google nixes its Earth AI feature one day after launch, amid criticism it would spread misinformation",
+    "date": "2026-08-01",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "A major platform shipped and yanked an AI feature within 24 hours once misuse became obvious — image-generation capability is outrunning the guardrails needed to protect trusted data sources."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260729051524.htm",
+    "title": "This new alloy is up to 10 times stronger than steel and surprisingly flexible",
+    "date": "2026-08-01",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A material this strong that can still be shaped without cracking could widen what's buildable in aerospace, energy, and defense hardware — a genuine new engineering option, not an incremental one."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260729043937.htm",
+    "title": "Scientists left water inside a battery and nearly doubled its power",
+    "date": "2026-08-01",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "Cheaper, more abundant sodium-ion batteries with a built-in desalination angle could matter for coastal and off-grid energy and water infrastructure — a capability shift worth tracking as it matures."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/31/fresh-off-its-wiz-payout-index-ventures-raises-2b-across-three-funds/",
+    "title": "Fresh off its Wiz payout, Index Ventures raises $2B across three funds",
+    "date": "2026-08-01",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "A top VC deploying fresh billions right after a blockbuster exit signals continued confidence in funding AI infrastructure and robotics — useful context for where venture capital is flowing next."
+  }
+]
