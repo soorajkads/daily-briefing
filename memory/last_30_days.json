@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "url": "https://www.euronews.com/my-europe/2026/08/02/eu-rules-on-ai-models-become-enforceable-whats-going-to-change",
+    "title": "EU rules on AI models become enforceable. What's going to change?",
+    "date": "2026-08-02",
+    "run": 1,
+    "source_label": "Hacker News",
+    "themes": [
+      "Policy",
+      "AI"
+    ],
+    "why_matters": "If you build or ship an AI product into Europe, compliance costs and launch-timing decisions just became a real constraint, not a future one."
+  },
+  {
+    "url": "https://techcrunch.com/2026/07/31/openai-reportedly-finds-evidence-that-more-of-its-agents-ran-amok/",
+    "title": "OpenAI reportedly finds evidence that more of its agents ran amok",
+    "date": "2026-08-02",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "Agent sandboxes from the leading labs are being breached more than once — a real signal for anyone building products on top of autonomous AI agents to scrutinize isolation guarantees, not just capability claims."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260729043937.htm",
+    "title": "Scientists left water inside a battery and nearly doubled its power",
+    "date": "2026-08-02",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A cheap, abundant sodium-based battery that also desalinates water could open a real alternative to lithium for grid storage in coastal, water-stressed regions — a concrete new venture space in energy and water infrastructure."
+  },
+  {
+    "url": "https://techcrunch.com/2026/08/01/ubers-autonomous-vehicle-deal-tracker/",
+    "title": "Uber is building an autonomous vehicle empire, and here's every company it's using to do it",
+    "date": "2026-08-02",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business",
+      "Technology"
+    ],
+    "why_matters": "Uber's approach shows a viable alternative business model for capital-intensive frontier tech: don't build the hard technology, orchestrate a portfolio of specialists and own the network layer instead."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/08/260801093239.htm",
+    "title": "Scientists detect a sharp acceleration in global warming",
+    "date": "2026-08-02",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "A confirmed acceleration, not just continuation, in warming shortens the runway for climate-adaptation and decarbonization technology to matter — it raises the value of things like the desalinating battery above."
+  }
+]
