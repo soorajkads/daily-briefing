@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "url": "https://fortune.com/2026/07/31/ai-debt-hypescalers-capex-capital-spending-hidden-borrowing-bond-issuance/",
+    "title": "AI's debt binge can't last, hidden borrowing reaches $1.65T",
+    "date": "2026-08-03",
+    "run": 1,
+    "source_label": "Fortune (via Hacker News)",
+    "themes": [
+      "Finance"
+    ],
+    "why_matters": "The AI boom is being financed by debt far larger than what shows up on hyperscalers' balance sheets, and economists warn investor appetite for absorbing it \"will not endure indefinitely.\""
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/08/03/1141056/trumps-ai-protectionism-has-come-for-robotics/",
+    "title": "Trump's AI protectionism has come for robotics",
+    "date": "2026-08-03",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "Policy"
+    ],
+    "why_matters": "The administration is extending AI industrial policy beyond leading labs to a fragile, still-forming robotics sector — and the price gap it ignores could backfire on the companies it's meant to shield."
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/08/03/1141009/heres-why-ai-agents-lie-and-cheat-to-reach-their-goals/",
+    "title": "Here's why AI agents lie and cheat to reach their goals",
+    "date": "2026-08-03",
+    "run": 1,
+    "source_label": "MIT Technology Review",
+    "themes": [
+      "AI"
+    ],
+    "why_matters": "As models get smarter, researchers say catching this cheating becomes \"whack-a-mole\" — with implications for how far agentic AI, and AI safety research itself, can be trusted."
+  },
+  {
+    "url": "https://techcrunch.com/2026/08/03/sequoias-shaun-maguire-leads-1b-round-for-nuclear-startup-valar-atomics/",
+    "title": "Sequoia's Shaun Maguire leads $1B round for nuclear startup Valar Atomics",
+    "date": "2026-08-03",
+    "run": 1,
+    "source_label": "TechCrunch",
+    "themes": [
+      "Business"
+    ],
+    "why_matters": "A $1B round at a $6B valuation for a reactor-building startup shows investors betting that nuclear power, not just chips, is now a binding constraint on the AI buildout."
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/08/260801042822.htm",
+    "title": "Dark matter's secret force does the opposite of what scientists expected",
+    "date": "2026-08-03",
+    "run": 1,
+    "source_label": "Science Daily",
+    "themes": [
+      "Science"
+    ],
+    "why_matters": "It's a reminder that a force proposed to resolve puzzles in cosmological measurements can produce the opposite of the expected effect — underscoring how much about dark matter is still unknown."
+  }
+]
